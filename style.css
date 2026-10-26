@@ -1,10 +1,21 @@
-
 body {
-    background-color: black;
-
+   background-color: black;
 }
 
 nav {
     text-align: right;
-
 }
+
+.info {
+    text-align: left !important;
+}
+
+a {
+    color: black;
+}
+
+div {
+    color: white;
+    text-align: center;
+}
+
