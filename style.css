@@ -2,12 +2,14 @@ body {
    background-color: black;
 }
 
-nav {
-    text-align: right;
+.logo {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
 }
 
-.info {
-    text-align: left !important;
+nav {
+    text-align: right;
 }
 
 a {
