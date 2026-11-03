@@ -11,6 +11,12 @@ body {
     position: absolute;
 }
 
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 h1 {
     display: block;
     margin-left: auto;
